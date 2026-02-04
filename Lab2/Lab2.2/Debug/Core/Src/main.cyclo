@@ -1,0 +1,10 @@
+../Core/Src/main.c:98:5:main	2
+../Core/Src/main.c:207:6:SystemClock_Config	4
+../Core/Src/main.c:258:13:MX_ADC1_Init	4
+../Core/Src/main.c:325:13:MX_TIM1_Init	5
+../Core/Src/main.c:397:13:MX_GPIO_Init	1
+../Core/Src/main.c:472:6:StartDefaultTask	1
+../Core/Src/main.c:490:6:MotorTask1	5
+../Core/Src/main.c:553:6:UI_Task1	8
+../Core/Src/main.c:592:6:TriggerBuzzerBeep	1
+../Core/Src/main.c:601:6:Error_Handler	1

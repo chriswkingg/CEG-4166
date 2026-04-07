@@ -1,0 +1,14 @@
+../Core/Src/main.c:785:6:BuzzerTimerCallback	1
+../Core/Src/main.c:799:6:StartTask1	1
+../Core/Src/main.c:819:6:StartMotorTask	3
+../Core/Src/main.c:853:6:StartUITask	3
+../Core/Src/main.c:884:6:ControlTask	13
+../Core/Src/main.c:229:5:_write	1
+../Core/Src/main.c:236:10:Read_Potentiometer	2
+../Core/Src/main.c:249:6:TouchPad_Init	1
+../Core/Src/main.c:386:6:SystemClock_Config	4
+../Core/Src/main.c:271:5:main	16
+../Core/Src/main.c:764:6:HAL_GPIO_EXTI_Callback	3
+../Core/Src/main.c:780:6:EXTI5_IRQHandler	1
+../Core/Src/main.c:973:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:991:6:Error_Handler	1
